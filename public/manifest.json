@@ -1,0 +1,17 @@
+{
+  "name": "GeM Tender & BOQ Intelligence Desk",
+  "short_name": "GeM Desk",
+  "description": "Private GeM Tender, BOQ Repair, Eligibility Rules, Margin Lab & AI Bid Advisory Workspace",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F6F2",
+  "theme_color": "#0F223D",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

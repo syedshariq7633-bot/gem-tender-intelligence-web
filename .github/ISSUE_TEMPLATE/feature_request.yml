@@ -1,0 +1,29 @@
+name: Feature Request
+description: Suggest an improvement to the GeM Advisory Desk web UI or demo showcase
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Motivation
+      description: What workflow or UX gap does this feature address?
+      placeholder: I'm trying to...
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe the UI or interaction you'd like to see.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Any alternative layouts or approaches you've considered.
+    validations:
+      required: false
